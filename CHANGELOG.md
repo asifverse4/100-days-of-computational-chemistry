@@ -6,7 +6,10 @@
 - CI audit of every `tool.py` with the pinned `uncertainty-and-units` auditor. It found a real problem in Day 17 (fit uncertainties about 43% too small in a simulation), which is fixed: raw-count patterns are now fitted with counting-statistics weights.
 - The Day 10 check now validates `AGENTS.md` and the format of any project skill.
 
-## Phase 2: Nanomaterial and spectroscopy data (Days 11-20, in progress)
+## Phase 3: DFT and xTB workflows (Days 21-30, in progress)
+- Day 21: ORCA input generator with spin-state, basis-set, dispersion and solvent checks. Inputs are checked against the ORCA 6 manual, but were not run through ORCA.
+
+## Phase 2: Nanomaterial and spectroscopy data (Days 11-20)
 - Day 11: UV-vis plotter with peak detection.
 - Day 12: Tauc plot and optical band gap calculator.
 - Day 13: relative fluorescence quantum yield calculator (IUPAC equation, gradient and single-point methods).

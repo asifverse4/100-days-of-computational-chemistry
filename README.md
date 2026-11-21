@@ -10,7 +10,7 @@
 Python · RDKit · xTB · free and open source (MIT)
 
 [![CI](https://github.com/asifverse4/100-days-of-computational-chemistry/actions/workflows/ci.yml/badge.svg)](https://github.com/asifverse4/100-days-of-computational-chemistry/actions/workflows/ci.yml)
-![streak](https://img.shields.io/badge/streak-day%2020%2F100-blue)
+![streak](https://img.shields.io/badge/streak-day%2021%2F100-blue)
 ![python](https://img.shields.io/badge/python-3.11%2B-3776AB)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -39,6 +39,7 @@ Each day adds one tool you can run in a minute: spectroscopy, DFT/xTB, docking/M
 | 18 | [TEM size distribution](days/day18-tem-size-distribution/) | Histogram and lognormal fit of particle sizes with mean, geometric mean and SD, confidence intervals and fit checks | `python tool.py example/synthetic_sizes.csv --column diameter_nm -o sizes.png` |
 | 19 | [Baseline and smoothing](days/day19-baseline-smoothing/) | Smooth spectra and remove baselines (polynomial, asymmetric least squares, SNIP, anchors) with checks that the peaks survive | `python tool.py example/synthetic_spectrum.csv --baseline asls --baseline-lambda 1e7 -o corrected.png` |
 | 20 | [spectra-kit release](days/day20-spectra-kit-release/) | Mini release spectra-kit v0.1.0 (Days 11 to 19 as commands) and the release checker that builds, inspects, installs and tests it | `python days/day20-spectra-kit-release/tool.py` |
+| 21 | [ORCA input generator](days/day21-orca-input-generator/) | Write ORCA inputs for DFT jobs (single point, optimization, frequencies, TDDFT) from XYZ geometries, with spin-state, basis-set and solvent checks | `python tool.py example/ethanol.xyz --preset opt-freq -o ethanol.inp` |
 
 New tools land every day. The generated list of every tool is [INDEX.md](INDEX.md), and the full plan is in [ROADMAP.md](ROADMAP.md).
 
@@ -113,7 +114,8 @@ python tool.py example/input.smi -o out.csv   # a list, writes a CSV
 | get a particle size distribution from TEM measurements | [Day 18](days/day18-tem-size-distribution/) |
 | smooth a spectrum and remove its baseline | [Day 19](days/day19-baseline-smoothing/) |
 | install the spectroscopy tools of Days 11 to 19 as commands | [`spectra-kit`](spectra-kit/) (`pip install ./spectra-kit`) |
-| set up ORCA / Psi4 jobs and read DFT results | Days 21-30, coming |
+| write an ORCA input for a DFT job from an XYZ geometry | [Day 21](days/day21-orca-input-generator/) |
+| Psi4 inputs and reading DFT and xTB results | Days 22-30, coming |
 | dock ligands and analyze MD | Days 31-40, coming |
 
 ## Roadmap at a glance
@@ -177,6 +179,7 @@ The package copies the daily tools and CI fails if a copy is out of date. After 
 | 18 | TEM Size Distribution | [`days/day18-tem-size-distribution/`](days/day18-tem-size-distribution/) |
 | 19 | Baseline Smoothing | [`days/day19-baseline-smoothing/`](days/day19-baseline-smoothing/) |
 | 20 | spectra-kit Release | [`days/day20-spectra-kit-release/`](days/day20-spectra-kit-release/) |
+| 21 | ORCA Input Generator | [`days/day21-orca-input-generator/`](days/day21-orca-input-generator/) |
 
 ## Contributing
 Issues and PRs are welcome. See [`CONTRIBUTING.md`](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
